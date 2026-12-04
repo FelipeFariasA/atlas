@@ -2,14 +2,14 @@
 name: Atlas de Farmacología
 description: A pharmacology course for midwifery students, laid out as five plates of an anatomical atlas.
 colors:
-  shell-venous: "#1f3f66"
-  shell-venous-dark: "#14263d"
+  shell-matrona: "#9e2a24"
+  shell-matrona-dark: "#5a1a17"
   accent-venous: "#1f4f86"
   accent-venous-dark: "#8fb8e8"
   accent-ink-dark: "#a9c8ee"
   on-accent: "#ffffff"
   on-accent-dark: "#0d1420"
-  shell-subtitle: "#cfdcec"
+  shell-subtitle: "#f6d5d1"
   ink-arterial: "#b8322a"
   ink-arterial-dark: "#ef7d72"
   ink-nerve: "#8f6208"
@@ -134,7 +134,7 @@ spacing:
   page-bottom: "64px"
 components:
   shell-band:
-    backgroundColor: "{colors.shell-venous}"
+    backgroundColor: "{colors.shell-matrona}"
     textColor: "{colors.on-accent}"
     typography: "{typography.display}"
     padding: "clamp(14px, 2vw, 24px) 0"
@@ -208,7 +208,7 @@ The course is an anatomical atlas. Its home is five plates on a white ground, on
 The mood is serious, exact and calm, with warmth from the inks and the serif rather than from decoration. Density is moderate. Plates breathe, with a 64px gutter between figure and callouts, while study views like the table, the exercises and the workshops stay close to lists. Structure comes from hairlines, numbered circles and figures, not from boxes. The system turns down the card-grid course dashboard.
 
 **Key Characteristics:**
-- White plate ground with a venous-blue shell band. The two have equal standing in light and dark.
+- White plate ground with a deep red shell band, the color of the midwifery profession in Chile. The two have equal standing in light and dark.
 - Five anatomical unit inks that are inherited per unit through one variable, so the figure, leaders, numerals and chips of a unit all share its ink.
 - Inline SVG figures drawn as line engravings: a 2.4px outline, a 10% tint fill and 40° diagonal hatching for shadow.
 - Hairline leaders (1px, 75% opacity) that end in open dots, which fill when a class is mastered.
@@ -216,10 +216,10 @@ The mood is serious, exact and calm, with warmth from the inks and the serif rat
 
 ## Colors
 
-A venous-blue shell and a white plate carry five anatomical inks. Each ink keeps to its own unit, and green, amber and red are kept for state alone. Every color is a `light-dark()` pair. The frontmatter lists the light value under the bare key and the dark value under the `-dark` key.
+A deep red shell (the midwives' color) and a white plate carry five anatomical inks. Each ink keeps to its own unit, and green, amber and red are kept for state alone. Every color is a `light-dark()` pair. The frontmatter lists the light value under the bare key and the dark value under the `-dark` key.
 
 ### Primary
-- **Venous Shell** (shell-venous / shell-venous-dark): The header band only. It carries the title in white, with the subtitle in **Shell Subtitle** (shell-subtitle).
+- **Matrona Shell** (shell-matrona / shell-matrona-dark): The header band only, in the red that identifies midwives (matronas) in Chile. It is darker than Arterial Red so it never reads as a state color. It carries the title in white (7.5:1 light, 13:1 dark), with the subtitle in **Shell Subtitle** (shell-subtitle, 5.5:1 light, 9.6:1 dark).
 - **Venous Accent** (accent-venous / accent-venous-dark, with accent-ink-dark for text in dark mode): The interactive voice. It fills primary buttons and selected tabs, colors active nav text, in-text links, the pager, exercise numerals and the result numeral, and draws the 3px focus ring and the text caret.
 
 ### Secondary: the unit inks
