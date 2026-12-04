@@ -26,8 +26,6 @@ Edita siempre `src/`, nunca `dist/`. Ver `CLAUDE.md`, `PRODUCT.md` y `DESIGN.md`
 
 ## Publicación
 
-**Vercel:** `vercel.json` define el build (`python3 build.py`) y la salida (`dist/`). Importa el repo en Vercel (*Add New → Project*) y cada push a `main` despliega a producción; cada PR recibe una URL de vista previa.
-
-**GitHub Pages:** `.github/workflows/pages.yml` construye y publica en GitHub Pages en cada push a `main`. Para activarlo: *Settings → Pages → Source: GitHub Actions*.
+`vercel.json` define el build (`python3 build.py`) y la salida (`dist/`). Importa el repo en Vercel (*Add New → Project*) y cada push a `main` despliega a producción; cada PR recibe una URL de vista previa.
 
 > Pendiente legal: el contenido deriva de las clases de las docentes del curso; confirmar el permiso antes de publicar o vender.
