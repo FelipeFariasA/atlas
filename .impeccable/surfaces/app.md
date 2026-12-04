@@ -16,7 +16,7 @@ User asked for three options; built: assigned (7), Impeccable's pick (1), and gr
 
 ## Direction contract — A. Lámina (assigned)
 THESIS: the course as an anatomical atlas; refuses the card-grid course dashboard.
-OWN-WORLD: white plate ground, venous-blue shell band, anatomical inks per unit (arterial red, nerve ochre, venous blue, muscle rose, plum); Literata display, Source Sans 3 text; hairline leader lines with numbered callouts.
+OWN-WORLD: white plate ground, deep red (matrona) shell band, anatomical inks per unit (arterial red, nerve ochre, venous blue, muscle rose, plum); Literata display, Source Sans 3 text; hairline leader lines with numbered callouts.
 STORY: student sees five plates, finds her class as a labelled callout, studies, returns to see callouts checked.
 FIRST VIEWPORT: blue header with title and nav; below, plate for unit 1 with figure left and leader-lined class callouts right; phone: figure above callouts.
 FORM: candidate 7 of 7. seed:f008b7dd8546e170
